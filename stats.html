@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Stats — RecallDeck</title><meta name="description" content="RecallDeck: flashcards and spaced repetition that make studying stick.">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="site-header"></div><main class="wrap">
+<section><span class="kicker">Progress</span><h2 style="margin-top:12px">Your memory, measured</h2>
+<p class="sub">Streaks, retention and per-deck mastery — updated after every review.</p>
+<div class="stats" id="statCards"></div>
+<div class="two" style="margin-top:28px;align-items:start">
+<div class="panel"><h3 style="margin-top:0">Reviews — last 7 days</h3><div class="bars" id="weekBars"></div></div>
+<div class="panel"><h3 style="margin-top:0">Study calendar — last 6 weeks</h3><div class="cal" id="cal"></div>
+<p class="muted small">Gold squares are days you reviewed. Today is outlined in coral — keep the chain alive!</p></div></div>
+<div class="panel" style="margin-top:26px"><h3 style="margin-top:0">Mastery by deck</h3><div id="masteryList"></div></div></section>
+</main><div id="site-footer"></div>
+<script src="app.js"></script><script>chrome();pageStats();</script></body></html>

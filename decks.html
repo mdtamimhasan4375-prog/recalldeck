@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deck Library — RecallDeck</title><meta name="description" content="RecallDeck: flashcards and spaced repetition that make studying stick.">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="site-header"></div><main class="wrap">
+<section><span class="kicker">Deck library</span><h2 style="margin-top:12px">Find your next deck</h2>
+<p class="sub">Search, filter by subject and sort by popularity, rating or cards due. Star your favourites and jump straight into a study session.</p>
+<div class="toolbar"><input id="q" placeholder="🔍 Search decks, authors, topics…">
+<select id="catFilter"></select>
+<select id="sort"><option value="popular">Most popular</option><option value="rating">Highest rated</option><option value="due">Most due today</option><option value="cards">Most cards</option><option value="az">A–Z</option></select>
+<label style="margin:0"><input type="checkbox" id="onlyFav" style="width:auto"> ★ Favourites only</label></div>
+<p class="muted" id="count"></p><div class="grid" id="deckGrid"></div></section>
+</main><div id="site-footer"></div>
+<script src="app.js"></script><script>chrome();pageDecks();</script></body></html>

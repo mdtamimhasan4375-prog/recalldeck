@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create a Deck — RecallDeck</title><meta name="description" content="RecallDeck: flashcards and spaced repetition that make studying stick.">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="site-header"></div><main class="wrap">
+<section><span class="kicker">Deck studio</span><h2 style="margin-top:12px">Create your own deck</h2>
+<p class="sub">Name it, add cards front-and-back, or paste CSV lines to import in bulk. Your deck saves instantly and joins your library.</p>
+<div class="two" style="align-items:start;margin-top:24px">
+<form class="panel" id="createForm"><h3 style="margin-top:0">New deck</h3>
+<label>Deck title *</label><input id="dTitle" placeholder="e.g. HSC Biology Chapter 3">
+<label>Category</label><select id="dCat"><option>Languages</option><option>Science</option><option>Medicine</option><option>Exams</option><option>Technology</option><option>Geography</option><option>History</option></select>
+<label>Level</label><select id="dLevel"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
+<label>Description</label><textarea id="dDesc" rows="2" placeholder="What will learners master with this deck?"></textarea>
+<label>Cards (front / back) *</label><div id="cardRows"></div>
+<button type="button" class="btn small gold" id="addRow">+ Add card</button>
+<button class="btn primary" style="width:100%;margin-top:18px">Save deck &amp; start studying</button></form>
+<div><div class="panel"><h3 style="margin-top:0">⬆ Import from CSV</h3>
+<p class="muted small">One card per line: <code>front,back</code>. Paste from a spreadsheet export and we will fill the editor.</p>
+<textarea id="importText" rows="6" placeholder="Capital of Italy?,Rome&#10;H₂O is?,Water"></textarea>
+<button class="btn blue" id="importBtn" style="margin-top:12px">Import into editor</button></div>
+<div class="hero-img" style="margin-top:22px"><img src="images/notes.jpg" alt="Handwritten study notes"></div></div></div>
+<h2 style="margin-top:44px">Your personal decks</h2><div class="grid" id="myList"></div></section>
+</main><div id="site-footer"></div>
+<script src="app.js"></script><script>chrome();pageCreate();</script></body></html>
